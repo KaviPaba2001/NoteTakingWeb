@@ -1,0 +1,97 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.categoryBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.dateText {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.actions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.actions button:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.deleteButton:hover {
+  border-color: var(--error);
+  color: var(--error);
+  background-color: rgba(255, 0, 0, 0.1); /* Replace with your error color's RGB and desired opacity */
+  /* If your --error variable is not pure red, update the RGB values accordingly */
+}
+
+.title {
+  font-size: 42px;
+  font-weight: bold;
+  color: var(--text);
+  line-height: 1.2;
+  margin: 0 0 24px 0;
+}
+
+.tagsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.tag {
+  background-color: rgba(0, 123, 255, 0.2); /* Replace with your primary color's RGB and desired opacity */
+  color: var(--primary);
+  padding: 8px 14px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.content {
+  font-size: 18px;
+  line-height: 2;
+  color: var(--text);
+  opacity: 0.9;
+}

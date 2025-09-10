@@ -1,0 +1,124 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: var(--surface);
+  border-radius: 16px;
+  padding: 0 20px 20px 20px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.handleBar {
+  width: 40px;
+  height: 5px;
+  background-color: var(--border);
+  border-radius: 2.5px;
+  margin: 10px auto 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.appIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.appName {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--text);
+  margin: 0;
+}
+
+.appVersion {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.description {
+  font-size: 16px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.itemContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  background: none;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  cursor: pointer;
+  color: var(--text);
+}
+
+.itemContainer:last-child {
+  border-bottom: none;
+}
+
+.itemIcon {
+  margin-right: 16px;
+  color: var(--primary);
+}
+
+.itemLabel {
+  flex: 1;
+  font-size: 16px;
+  text-align: left;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border);
+}

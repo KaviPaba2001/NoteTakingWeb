@@ -1,0 +1,40 @@
+.container {
+  display: flex;
+  align-items: center;
+  background-color: var(--surface);
+  border-radius: 12px;
+  padding: 0 16px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border);
+}
+
+.searchIcon {
+  color: var(--text-secondary);
+  margin-right: 12px;
+}
+
+.input {
+  flex: 1;
+  font-size: 16px;
+  color: var(--text);
+  font-weight: 500;
+  padding: 14px 0;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-secondary);
+}
+
+.clearButton {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0;
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+}

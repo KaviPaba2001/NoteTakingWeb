@@ -1,24 +1,32 @@
-import logo from './logo.svg';
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
+import { NotesProvider } from './context/NotesContext';
+import Layout from './components/Layout';
+import HomePage from './pages/HomePage';
+import SearchPage from './pages/SearchPage';
+import CategoriesPage from './pages/CategoriesPage';
+import SettingsPage from './pages/SettingsPage';
+import AddEditNotePage from './pages/AddEditNotePage';
+import NoteDetailPage from './pages/NoteDetailPage';
+import LegalPage from './pages/LegalPage';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <NotesProvider>
+      <Layout>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/search" element={<SearchPage />} />
+          <Route path="/categories" element={<CategoriesPage />} />
+          <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/new" element={<AddEditNotePage />} />
+          <Route path="/edit/:noteId" element={<AddEditNotePage />} />
+          <Route path="/note/:noteId" element={<NoteDetailPage />} />
+          <Route path="/legal/:page" element={<LegalPage />} />
+        </Routes>
+      </Layout>
+    </NotesProvider>
   );
 }
 

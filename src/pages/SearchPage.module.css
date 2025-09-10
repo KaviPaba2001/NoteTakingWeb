@@ -1,0 +1,53 @@
+.container {
+  padding-top: 10px;
+}
+
+.resultsHeader {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 20px 0;
+}
+
+.resultsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.emptyContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+  margin-top: 50px;
+}
+
+.emptyIconContainer {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(58, 134, 255, 0.1), rgba(58, 134, 255, 0));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.emptyTitle {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--text);
+}
+
+.emptySubtitle {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-top: 12px;
+  line-height: 1.5;
+  max-width: 400px;
+}
